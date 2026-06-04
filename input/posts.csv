@@ -1,0 +1,101 @@
+PostID,UserID,Content,Timestamp,Likes,Retweets,Hashtags,SentimentScore
+101,7,Great performance on mobile.,2026-05-26 17:55:21,139,41,"#cleanUI,#love",-0.96
+102,1,Worst experience ever.,2026-06-02 03:55:21,55,40,#UX,-0.09
+103,7,Worst experience ever.,2026-05-29 19:55:21,36,29,"#cleanUI,#UX",-0.93
+104,2,Such a smooth interface!,2026-05-26 18:55:21,136,2,"#social,#design,#AI",-0.22
+105,2,Such a smooth interface!,2026-06-01 12:55:21,65,38,"#AI,#love,#mood",-0.41
+106,6,I’m impressed with the speed.,2026-05-30 04:55:21,112,45,"#UX,#bug,#fail",0.77
+107,10,Worst experience ever.,2026-06-02 20:55:21,32,45,#mood,-0.86
+108,9,Just another day...,2026-06-01 14:55:21,119,42,"#love,#social,#fail",-0.85
+109,3,Worst experience ever.,2026-05-31 11:55:21,126,49,"#social,#bug,#design",0.89
+110,10,Worst experience ever.,2026-05-26 09:55:21,44,30,"#social,#UX",-0.87
+111,5,This app keeps crashing. So annoying.,2026-05-28 09:55:21,125,23,"#love,#AI,#tech",-0.11
+112,4,Great performance on mobile.,2026-05-29 12:55:21,76,32,"#design,#cleanUI,#mood",0.53
+113,1,Can’t stop using it!,2026-05-28 21:55:21,81,44,"#fail,#tech",-0.93
+114,7,This app keeps crashing. So annoying.,2026-06-02 04:55:21,48,36,"#social,#fail,#design",0.89
+115,1,Worst experience ever.,2026-06-02 10:55:21,31,38,#bug,-0.94
+116,2,Worst experience ever.,2026-05-27 08:55:21,11,50,"#fail,#AI,#UX",0.1
+117,9,Great performance on mobile.,2026-05-27 09:55:21,129,47,"#fail,#bug,#UX",0.37
+118,7,Loving the new update!,2026-05-30 00:55:21,23,3,#design,-0.87
+119,8,Can’t stop using it!,2026-05-29 11:55:21,3,47,"#UX,#tech",-0.17
+120,2,I’m impressed with the speed.,2026-05-25 00:55:21,83,23,"#love,#fail",0.72
+121,1,This app keeps crashing. So annoying.,2026-06-02 17:55:21,97,34,"#tech,#social,#cleanUI",-0.16
+122,1,Absolutely love the UX!,2026-05-27 03:55:21,19,49,#AI,-0.84
+123,10,Just another day...,2026-05-25 13:55:21,9,48,"#fail,#UX",0.05
+124,6,Can’t stop using it!,2026-05-26 01:55:21,31,19,"#fail,#bug,#love",-0.52
+125,9,Worst experience ever.,2026-06-03 20:55:21,60,14,#fail,0.37
+126,3,Absolutely love the UX!,2026-05-31 15:55:21,146,7,"#tech,#AI",-0.42
+127,3,I’m impressed with the speed.,2026-05-30 12:55:21,93,24,"#social,#tech,#design",-0.01
+128,8,Just another day...,2026-06-01 15:55:21,133,40,#UX,0.16
+129,2,Can’t stop using it!,2026-05-29 18:55:21,98,46,"#tech,#bug,#mood",0.54
+130,9,Needs dark mode ASAP!,2026-05-30 20:55:21,45,0,#UX,0.29
+131,6,Loving the new update!,2026-06-03 13:55:21,10,12,"#cleanUI,#fail",0.3
+132,1,Absolutely love the UX!,2026-05-25 16:55:21,146,39,"#AI,#tech",-0.57
+133,3,Worst experience ever.,2026-05-28 00:55:21,69,25,"#social,#love",-0.23
+134,5,Loving the new update!,2026-06-01 06:55:21,87,19,"#UX,#love",0.16
+135,7,Such a smooth interface!,2026-06-03 18:55:21,41,27,"#UX,#fail,#design",0.35
+136,3,Absolutely love the UX!,2026-05-31 18:55:21,43,6,#AI,-0.84
+137,5,Can’t stop using it!,2026-05-26 04:55:21,148,43,"#cleanUI,#AI,#design",0.04
+138,6,Just another day...,2026-06-02 10:55:21,99,41,"#bug,#tech,#fail",-0.65
+139,9,I’m impressed with the speed.,2026-05-27 09:55:21,7,44,"#tech,#AI,#design",-0.78
+140,2,Such a smooth interface!,2026-06-02 22:55:21,32,21,#social,0.84
+141,5,Absolutely love the UX!,2026-05-25 21:55:21,19,24,"#fail,#UX",-0.08
+142,4,Can’t stop using it!,2026-06-02 00:55:21,126,46,"#design,#AI,#cleanUI",-0.78
+143,3,Loving the new update!,2026-05-30 09:55:21,122,19,"#design,#bug",-0.28
+144,7,Just another day...,2026-05-31 16:55:21,118,43,#cleanUI,-0.9
+145,2,Can’t stop using it!,2026-05-29 00:55:21,61,48,"#cleanUI,#bug",-0.54
+146,3,Can’t stop using it!,2026-06-02 10:55:21,94,47,"#design,#cleanUI",-0.37
+147,8,Just another day...,2026-06-03 03:55:21,39,13,#cleanUI,0.49
+148,4,Absolutely love the UX!,2026-06-02 19:55:21,53,36,"#social,#UX",0.16
+149,8,Absolutely love the UX!,2026-05-31 03:55:21,120,42,#fail,0.84
+150,7,Can’t stop using it!,2026-05-29 15:55:21,16,15,#love,0.03
+151,2,Great performance on mobile.,2026-06-01 06:55:21,12,12,"#mood,#fail",0.13
+152,4,Can’t stop using it!,2026-05-29 16:55:21,118,23,#bug,0.16
+153,2,Absolutely love the UX!,2026-06-03 10:55:21,111,49,#AI,0.03
+154,5,Can’t stop using it!,2026-05-25 14:55:21,51,8,#AI,-0.54
+155,2,Can’t stop using it!,2026-05-31 18:55:21,73,45,"#cleanUI,#design",0.04
+156,2,Worst experience ever.,2026-06-03 14:55:21,26,50,"#social,#AI",0.11
+157,3,Needs dark mode ASAP!,2026-05-26 17:55:21,60,34,#design,-0.05
+158,5,This app keeps crashing. So annoying.,2026-05-28 04:55:21,60,12,"#bug,#fail",-0.42
+159,6,Such a smooth interface!,2026-05-27 23:55:21,131,42,"#fail,#cleanUI",0.25
+160,6,Just another day...,2026-06-02 05:55:21,129,50,"#fail,#love,#design",0.77
+161,8,Absolutely love the UX!,2026-05-26 01:55:21,117,31,#cleanUI,0.65
+162,6,Can’t stop using it!,2026-05-31 07:55:21,143,44,#bug,0.19
+163,6,Great performance on mobile.,2026-06-02 20:55:21,142,39,"#UX,#love,#AI",-0.76
+164,5,I’m impressed with the speed.,2026-05-25 18:55:21,96,19,"#mood,#cleanUI,#bug",0.33
+165,3,Needs dark mode ASAP!,2026-06-01 05:55:21,135,7,"#tech,#cleanUI",0.18
+166,10,Great performance on mobile.,2026-05-25 05:55:21,57,38,#UX,-0.84
+167,9,Absolutely love the UX!,2026-05-27 12:55:21,86,9,"#design,#UX,#bug",0.26
+168,4,This app keeps crashing. So annoying.,2026-05-27 04:55:21,115,11,"#tech,#fail,#love",0.3
+169,5,Great performance on mobile.,2026-05-30 09:55:21,134,13,"#cleanUI,#AI,#design",-0.4
+170,5,Great performance on mobile.,2026-05-30 05:55:21,22,38,"#love,#cleanUI",-0.8
+171,10,Absolutely love the UX!,2026-06-03 18:55:21,86,10,"#mood,#design,#tech",-0.73
+172,4,Loving the new update!,2026-05-30 15:55:21,1,40,#social,-0.65
+173,7,This app keeps crashing. So annoying.,2026-06-03 12:55:21,119,14,"#mood,#social,#love",-0.53
+174,6,Loving the new update!,2026-05-31 16:55:21,103,0,#love,0.63
+175,7,This app keeps crashing. So annoying.,2026-05-25 17:55:21,61,38,"#mood,#bug,#love",0.43
+176,3,Worst experience ever.,2026-05-27 01:55:21,53,1,"#cleanUI,#UX",0.33
+177,8,Loving the new update!,2026-05-26 20:55:21,118,30,#tech,-0.69
+178,10,Needs dark mode ASAP!,2026-06-02 20:55:21,46,22,#cleanUI,-0.22
+179,8,Loving the new update!,2026-05-25 18:55:21,46,27,"#fail,#social,#cleanUI",-0.91
+180,7,Just another day...,2026-06-03 12:55:21,3,13,#bug,-0.3
+181,10,Great performance on mobile.,2026-05-27 09:55:21,50,47,#UX,-0.47
+182,8,Can’t stop using it!,2026-06-02 00:55:21,49,1,"#AI,#social,#UX",0.21
+183,1,Loving the new update!,2026-05-31 12:55:21,127,8,#design,-0.72
+184,6,Such a smooth interface!,2026-05-31 14:55:21,40,25,#bug,0.34
+185,1,Great performance on mobile.,2026-06-01 02:55:21,90,42,"#bug,#AI",0.55
+186,6,This app keeps crashing. So annoying.,2026-05-30 22:55:21,42,47,"#fail,#AI",0.66
+187,9,Great performance on mobile.,2026-05-25 17:55:21,15,19,#mood,-0.67
+188,7,Loving the new update!,2026-05-30 15:55:21,31,4,"#mood,#fail",-0.26
+189,10,Just another day...,2026-06-03 02:55:21,134,42,#mood,0.2
+190,5,Loving the new update!,2026-06-01 14:55:21,126,25,"#design,#AI,#mood",0.83
+191,9,Loving the new update!,2026-05-27 10:55:21,133,34,#tech,-0.41
+192,4,Great performance on mobile.,2026-05-30 23:55:21,15,37,"#UX,#design",0.21
+193,10,Can’t stop using it!,2026-05-26 21:55:21,103,22,"#social,#design",-0.86
+194,5,Loving the new update!,2026-05-29 03:55:21,142,44,#love,-0.39
+195,8,Worst experience ever.,2026-06-03 09:55:21,99,40,"#mood,#UX",0.4
+196,3,Just another day...,2026-05-30 20:55:21,75,15,"#UX,#love,#design",-0.31
+197,9,Needs dark mode ASAP!,2026-05-26 21:55:21,142,6,#cleanUI,-0.68
+198,9,Loving the new update!,2026-06-01 06:55:21,128,26,#AI,-0.04
+199,4,Such a smooth interface!,2026-05-28 15:55:21,42,12,"#bug,#social",-0.94
+200,5,Can’t stop using it!,2026-05-25 08:55:21,108,6,"#UX,#AI,#love",-0.36

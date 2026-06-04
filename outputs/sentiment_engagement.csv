@@ -1,0 +1,4 @@
+SentimentCategory,AvgLikes,AvgRetweets,AvgSentimentScore
+Negative,77.05,28.43,-0.67
+Neutral,76.33,28.36,0.03
+Positive,81.8,29.44,0.56
